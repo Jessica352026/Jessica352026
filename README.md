@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👩‍⚕️ Jessica Brito
 
-<!--
-**Jessica352026/Jessica352026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Tecnóloga em Radiologia  
+📚 Pós-graduação em Imaginologia  
+🪪 Registro ativo no CRTR  
 
-Here are some ideas to get you started:
+## Área de atuação
+- Radiologia
+- Diagnóstico por imagem
+- Imaginologia médica
+## Sobre mim
+Sou Tecnóloga em Radiologia, com pós-graduação em Imaginologia e registro ativo no CRTR. 
+Tenho interesse em atuar na área da saúde, especialmente em diagnóstico por imagem, contribuindo para a qualidade e segurança no atendimento aos pacientes.
+## Outros interesses profissionais
+Também tenho interesse em atuar em atividades online, como:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Tradução e revisão de textos em português
+- Avaliação de conteúdo em português
+- Tarefas simples de análise e classificação de textos
+- Projetos de inteligência artificial em língua portuguesa
+## Idiomas
+- Português: Fluente
